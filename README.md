@@ -1,6 +1,6 @@
 # Sentiment Analysis Dashboard
 
-A portfolio-ready full-stack project that classifies text as **Positive** or **Negative** using a small PyTorch model served through a Flask API, with a React frontend for live predictions.
+Full-stack project that classifies text as **Positive** or **Negative** using a small PyTorch model served through a Flask API, with a React frontend for live predictions.
 
 ## Tech Stack
 - **Backend:** Python, Flask, PyTorch, scikit-learn
